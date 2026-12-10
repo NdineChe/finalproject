@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+	<!-- 
+		Final Project CMIS 410
+		Author: Israel Chiwisa
+		Date: 12/08/2026
+		
+	
+	-->
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Cwi Photo-Studio professional photography">
+<title>Booking | Cwi Photo-Studio</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="container">
+<header>
+<h1>Cwi Photo-Studio</h1>
+<p>Capture • Create • Forever</p>
+</header>
+<div id="wrapper">
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="services.html">Services</a></li>
+<li><a href="portfolio.html">Portfolio</a></li>
+<li><a href="booking.html">Booking</a></li>
+</ul>
+</nav>
+<div id="main">
+<h2>Book a Session</h2>
+<p>Request a photo session and share your preferred date, photography needs, and questions.</p>
+<form id="bookingForm">
+<div><label for="fullName">Full Name *</label><input id="fullName" required placeholder="Your name"></div>
+<div><label for="email">Email Address *</label><input id="email" type="email" required placeholder="you@example.com"></div>
+<div><label for="phone">Phone Number</label><input id="phone" type="tel" placeholder="Your phone number"></div>
+<div><label for="service">Photography Service *</label><select id="service" required><option value="">Choose a service</option><option>Portrait Photography</option><option>Graduation Photos</option><option>Family Photography</option><option>Personal Branding</option><option>Special Events</option><option>Custom Session</option></select></div>
+<div><label for="date">Preferred Date</label><input id="date" type="date"></div>
+<div><label for="details">Tell us about your session</label><textarea id="details" placeholder="Share your ideas or questions..."></textarea></div>
+<button type="submit">Send Booking Request</button><p id="formMessage" aria-live="polite"></p></form>
+<p>Class-project demo: this form shows a confirmation message but does not send or store booking information.</p>
+</div>
+<aside>
+<h3>Get in Touch</h3>
+<p>We would love to hear from you.</p>
+<div class="social">
+<a href="https://www.facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook" aria-hidden="true"></i></a>
+<a href="https://www.instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+</div>
+</aside>
+<footer>
+<p><a href="index.html">Home</a> | <a href="services.html">Services</a> | <a href="portfolio.html">Portfolio</a> | <a href="booking.html">Booking</a></p>
+<p>&copy; 2026 Cwi Photo-Studio</p>
+</footer>
+</div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
